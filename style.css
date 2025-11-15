@@ -1,0 +1,44 @@
+.header{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navigation{
+    display:flex;
+    justify-content:left;
+    align-items: left;
+    flex-wrap:wrap;   
+}
+
+.sidebar{
+
+
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: rgb(0, 255, 68);
+}
+
+.container {
+    margin: 20px;
+}
+
+.row{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.row2{
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;    
+}
+
